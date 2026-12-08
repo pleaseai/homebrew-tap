@@ -1,26 +1,26 @@
 class Csp < Formula
   desc "Fast and accurate hybrid code search for agents"
   homepage "https://github.com/pleaseai/code-search"
-  version "0.1.11"
+  version "0.1.13"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pleaseai/code-search/releases/download/v0.1.11/csp-darwin-arm64"
-      sha256 "5404230ad91a81b8035cba925ea327ea2c8d3496c4648cb6df79ab7330b5a9d8"
+      url "https://github.com/pleaseai/code-search/releases/download/v0.1.13/csp-darwin-arm64"
+      sha256 "17cd5b3be450dd03a39eecbfa758684d184f9bb39d09b419c300c4fabc849e9b"
     else
-      url "https://github.com/pleaseai/code-search/releases/download/v0.1.11/csp-darwin-x64"
-      sha256 "9d2c4e9c73d8eb1d7161081a8e23721c89506b72338aa533ec8cf1464fba11b0"
+      url "https://github.com/pleaseai/code-search/releases/download/v0.1.13/csp-darwin-x64"
+      sha256 "2c2fcdd451b0ef3522b22a7052d6aad89d49c051b9e04573da95b46d51a040c0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pleaseai/code-search/releases/download/v0.1.11/csp-linux-arm64"
-      sha256 "dca476b931de54a9af513284d5c72ae89f89a9926d66859d70de5d72a0d4d8c1"
+      url "https://github.com/pleaseai/code-search/releases/download/v0.1.13/csp-linux-arm64"
+      sha256 "f9f8d5c34b74e52debcb5d58c4a2c534731edb62a6f65887e30f2e72cdebf4ce"
     else
-      url "https://github.com/pleaseai/code-search/releases/download/v0.1.11/csp-linux-x64"
-      sha256 "ba326a19684bfda81a1d795f6d5cc7b9a7c62421a2c8499944cb2356a7f8e9b0"
+      url "https://github.com/pleaseai/code-search/releases/download/v0.1.13/csp-linux-x64"
+      sha256 "86f3c06c9ca53aa1379e86267cfc511231ff409fd9d53bc2a447a1562fad824c"
     end
   end
 
