@@ -1,26 +1,26 @@
 class Shunt < Formula
   desc "Claude Code LLM gateway - Anthropic Messages proxy for OpenAI/Codex and compatible backends"
   homepage "https://github.com/pleaseai/shunt"
-  version "0.66.2"
+  version "0.67.0"
   license "MIT OR Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pleaseai/shunt/releases/download/v0.66.2/shunt-darwin-arm64"
-      sha256 "04a82565f706b79b5668e56ca8865d354e779298b4ab860ad6fbd0a992f726fe"
+      url "https://github.com/pleaseai/shunt/releases/download/v0.67.0/shunt-darwin-arm64"
+      sha256 "d490a7c73d6a75ae5414a6325749a8c185121279bcaa00a163371942baab6729"
     else
-      url "https://github.com/pleaseai/shunt/releases/download/v0.66.2/shunt-darwin-x64"
-      sha256 "4a88b8fa067947b18c87bcbf3b8b30bf8eae3f1b233698a5c83734ddb3fabda3"
+      url "https://github.com/pleaseai/shunt/releases/download/v0.67.0/shunt-darwin-x64"
+      sha256 "0f636b162bcb1b5fe177fcf380496fc26b127f9e327e7baf1f79f8b18b7accad"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pleaseai/shunt/releases/download/v0.66.2/shunt-linux-arm64"
-      sha256 "e59af463b7155af6720c71462e3ed25a322b9d8523b408dbe46e633723c6f2c3"
+      url "https://github.com/pleaseai/shunt/releases/download/v0.67.0/shunt-linux-arm64"
+      sha256 "3fba2f6cfbff510ceda2911abd59403849e69fc66038517faec610c37f005d05"
     else
-      url "https://github.com/pleaseai/shunt/releases/download/v0.66.2/shunt-linux-x64"
-      sha256 "13f6edc78adbc5f01f3204671953824b31d73535a78af01bdb5cf6a092cd076f"
+      url "https://github.com/pleaseai/shunt/releases/download/v0.67.0/shunt-linux-x64"
+      sha256 "cd217bfe1807af7c75acd7266fb3a06494ff5bd5507198f601682bded69b16b9"
     end
   end
 
